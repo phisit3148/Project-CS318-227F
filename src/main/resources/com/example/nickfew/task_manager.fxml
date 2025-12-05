@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+
+<VBox spacing="12" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.nickfew.TaskManagerController"
+      style="-fx-padding: 15;">
+
+
+    <HBox spacing="10">
+        <Label text="งาน:" />
+        <TextField fx:id="taskNameField" promptText="ชื่องาน" />
+        <Label text="ผู้รับผิดชอบ:" />
+        <TextField fx:id="assigneeField" promptText="ชื่อคนทำ" />
+        <Button text="Add" onAction="#addTask" />
+    </HBox>
+
+
+    <ListView fx:id="taskListView" prefHeight="250" />
+
+
+    <HBox spacing="10">
+        <Button text="Edit" onAction="#editTask" />
+        <Button text="Delete" onAction="#deleteTask" />
+        <Button text="Mark Done" onAction="#markDone" />
+        <Button text="Weekly Summary" onAction="#showSummary" />
+    </HBox>
+
+
+</VBox>
